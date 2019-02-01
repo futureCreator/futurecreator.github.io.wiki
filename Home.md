@@ -1,1 +1,1 @@
-Welcome to the futurecreator.github.io wiki!
+블로그 운영하면서 저장한 자료입니다.
